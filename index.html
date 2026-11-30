@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#222222">
+<title>Spendly</title>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div><h1 id="title">Spendly</h1><span id="sync" class="sync" role="status">Loading…</span></div>
+    <button class="icon" id="openSettings" type="button" aria-label="Settings" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h2M10 17h10M16 5v4M8 15v4"/></svg></button>
+  </header>
+  <main id="view" tabindex="-1"><p class="empty">Loading your records…</p></main>
+  <nav class="dock" aria-label="Sections">
+    <div class="tabs">
+    <button type="button" data-tab="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 11l8-7 8 7M6 10v10h12V10"/></svg><span>Home</span></button>
+    <button type="button" data-tab="history"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h12M8 12h12M8 18h12M4 6h.01M4 12h.01M4 18h.01"/></svg><span>History</span></button>
+    <button type="button" data-tab="reports"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 20v-8M12 20V4M19 20v-11"/></svg><span>Reports</span></button>
+    <button type="button" data-tab="plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM9 9h6M9 14h4"/></svg><span>Plan</span></button>
+    </div>
+    <button type="button" id="fab" aria-label="New entry" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></button>
+  </nav>
+</div>
+<dialog id="dlg" aria-labelledby="dlgTitle"><form id="form" novalidate></form></dialog>
+<div id="toast" class="toast" role="status" hidden><span></span><button type="button">Undo</button></div>
+<script src="app.js"></script>
+</body>
+</html>
